@@ -1,0 +1,30 @@
+{
+  "papers": [
+    {
+      "existingKey": "ITEM0001",
+      "title": "Measuring shade on walking routes",
+      "authors": [
+        {
+          "firstName": "Ari",
+          "lastName": "Lee"
+        }
+      ],
+      "year": 2025,
+      "kind": "journalArticle",
+      "folders": [
+        "FOLD0001"
+      ],
+      "tags": [
+        "Shade",
+        "Pedestrian Travel",
+        "Thermal Comfort",
+        "Field Survey",
+        "Urban Design"
+      ],
+      "short": "Shade on walking routes / 步行路线遮阴",
+      "summary": "A one-district survey measured afternoon shade on walking routes. Morning conditions were not observed.\n\n研究在一个城区调查了步行路线的午后遮阴情况，未观测早晨时段。",
+      "evidence": "Fictional demonstration. Methods, p. 2; limitations, p. 5. / 虚构示例，方法见第 2 页，局限见第 5 页。",
+      "reason": "Shade is the outcome. Walking defines the sample, not a second research question. / 研究重点是遮阴，步行只限定了样本范围。"
+    }
+  ]
+}

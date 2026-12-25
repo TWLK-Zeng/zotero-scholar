@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "collections": {
+    "ROOT0001": {
+      "name": "Cities",
+      "parent": null
+    },
+    "FOLD0001": {
+      "name": "Streets",
+      "parent": "ROOT0001"
+    },
+    "FOLD0002": {
+      "name": "Mobility",
+      "parent": "ROOT0001"
+    }
+  },
+  "records": [
+    {
+      "key": "ITEM0001",
+      "kind": "journalArticle",
+      "deleted": false,
+      "title": "Measuring shade on walking routes",
+      "doi": "",
+      "year": "2025",
+      "first": "Lee",
+      "collections": [
+        "ROOT0001"
+      ],
+      "tags": [
+        "Walking"
+      ],
+      "note": false,
+      "pdfs": []
+    }
+  ],
+  "otherHashes": []
+}

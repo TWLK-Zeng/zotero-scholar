@@ -1,0 +1,81 @@
+[
+  {
+    "field": "Clinical methods / 临床研究方法",
+    "folders": [
+      "Measurement",
+      "Treatment effects"
+    ],
+    "assigned": [
+      "FOLD0001"
+    ],
+    "title": "Agreement between two symptom rating scales",
+    "summary": "Two assessors scored the same visits. Agreement was measured. The design cannot estimate treatment effects.\n\n两名评估者对同一批就诊记录评分。研究测量评分一致性，无法推断治疗效果。",
+    "tags": [
+      "Measurement",
+      "Inter-rater Reliability",
+      "Symptoms",
+      "Agreement",
+      "Clinical Scales"
+    ],
+    "reason": "The study evaluates measurement, not treatment. / 只评估测量方法，未评价疗效。"
+  },
+  {
+    "field": "Computing / 计算机科学",
+    "folders": [
+      "Evaluation",
+      "Datasets"
+    ],
+    "assigned": [
+      "FOLD0001",
+      "FOLD0002"
+    ],
+    "title": "A public dataset for measuring retrieval stability",
+    "summary": "The study releases a test collection and evaluates rank stability under paraphrase. Results cover one language.\n\n研究发布测试集，考查同义改写对检索排序的影响。结果仅涉及一种语言。",
+    "tags": [
+      "Information Retrieval",
+      "Evaluation",
+      "Dataset",
+      "Rank Stability",
+      "Paraphrase"
+    ],
+    "reason": "The test collection and the evaluation are independently reusable. / 数据集和评测方法均可独立复用。"
+  },
+  {
+    "field": "History / 历史学",
+    "folders": [
+      "Source criticism",
+      "Trade statistics"
+    ],
+    "assigned": [
+      "FOLD0001"
+    ],
+    "title": "Editorial selection in a nineteenth-century port newspaper",
+    "summary": "Editorial omissions shape the surviving account of dock labor. Newspaper coverage cannot establish the size of the workforce.\n\n报刊的编辑取舍影响了码头劳动史料的留存，不能据此推断工人总数。",
+    "tags": [
+      "Press History",
+      "Source Criticism",
+      "Labor History",
+      "Archives",
+      "Editorial Selection"
+    ],
+    "reason": "The contribution concerns interpretation of sources. / 侧重史料解读。"
+  },
+  {
+    "field": "Ecology / 生态学",
+    "folders": [
+      "Plant succession",
+      "Bird migration"
+    ],
+    "assigned": [],
+    "title": "Soil acoustic monitoring along a forest gradient",
+    "summary": "The pilot study compares microphone placements across one forest gradient. The measurements describe sound, not species abundance.\n\n试验比较了森林梯度上的不同麦克风布设位置，测得的声音不能直接反映物种丰度。",
+    "tags": [
+      "Soil Ecology",
+      "Ecoacoustics",
+      "Monitoring",
+      "Sensor Placement",
+      "Forest Gradient"
+    ],
+    "reason": "Hold at root pending related independent studies. / 暂放根分类，等待其他独立研究。"
+  }
+]

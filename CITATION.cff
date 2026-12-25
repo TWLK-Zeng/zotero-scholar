@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the version used in your research. 请引用研究中实际使用的版本。"
+type: software
+title: Zotero Scholar
+version: 0.1.2
+authors:
+  - name: Zotero Scholar contributors
+license: MIT
+abstract: "A review-first skill for organizing research papers in Zotero. 一款先预览、后归档的 Zotero 科研文献管理技能。"
+keywords:
+  - reference management
+  - 文献管理
+  - research workflows
+  - 科研流程

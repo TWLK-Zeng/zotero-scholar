@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "root": "ROOT0001",
+  "name": "Cities",
+  "topic": "Access to outdoor space / 户外空间可达性",
+  "language": "en+zh",
+  "policy": "balanced",
+  "maxCollections": 3,
+  "density": "standard",
+  "noteLimit": 200,
+  "aliases": {
+    "Pedestrian Travel": "Walking",
+    "步行": "Walking"
+  },
+  "vocabulary": [
+    "Walking",
+    "Thermal Comfort"
+  ],
+  "tree": {
+    "ROOT0001": {"name": "Cities", "parent": null},
+    "FOLD0001": {"name": "Streets", "parent": "ROOT0001"},
+    "FOLD0002": {"name": "Mobility", "parent": "ROOT0001"}
+  },
+  "scope": {
+    "FOLD0001": "Streets and the built environment / 街道与建成环境",
+    "FOLD0002": "Transportation, access and modes / 交通可达性与出行方式"
+  }
+}

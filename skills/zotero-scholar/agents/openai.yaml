@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero Scholar · 科研文献助手"
+  short_description: "Preview papers, tags and notes · 预览文献分类、标签与笔记"
+  default_prompt: "Use $zotero-scholar to preview filing and flag conflicts. 请预览归档方案，标出冲突，暂不写入。"
